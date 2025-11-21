@@ -1,0 +1,6 @@
+*.pt
+
+yolo11_classify_work/
+dataset/
+material/
+
